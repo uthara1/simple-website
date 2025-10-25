@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Juniors Poster</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top left, #0ea5e9, #0f172a);
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .poster {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 2rem;
+      max-width: 900px;
+      width: 90%;
+      box-shadow: 0 0 40px rgba(14, 165, 233, 0.6);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .poster::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.05) 0 20px,
+        transparent 20px 40px
+      );
+      transform: rotate(10deg);
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: .5rem;
+      color: #38bdf8;
+      text-shadow: 0 0 20px #0ea5e9;
+      position: relative;
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-top: 1rem;
+      color: #facc15;
+      text-shadow: 0 0 10px #fbbf24;
+      position: relative;
+    }
+    p, li {
+      font-size: 1rem;
+      line-height: 1.6;
+      position: relative;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "⚡";
+      margin-right: .5rem;
+      color: #38bdf8;
+      text-shadow: 0 0 8px #38bdf8;
+    }
+    .section {
+      margin: 1.5rem 0;
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .course-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(56,189,248,0.2);
+    }
+    .course-card h3 {
+      margin: 0 0 .5rem;
+      color: #f8fafc;
+    }
+    .footer {
+      margin-top: 2rem;
+      font-size: .9rem;
+      color: #94a3b8;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <h1>🚀 Welcome Neo Squad </h1>
+    <p><em>“A New Beginning in the World of Innovation & Technology”</em></p>
+     <div class="section">
+      <h2>🏫 mentor college</h2>
+      <ul>
+        <li>First AI Intergrated college in kerala.</li>
+        
+        <li>There is no teachers and student.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🌟 Our Vision</h2>
+      <ul>
+        <li>To ignite creativity and innovation in every student.</li>
+        <li>To build leaders ready for a tech-driven world.</li>
+        
+      </ul>
+    </div>
+    
+
+    <div class="section">
+      <h2>🎯 Our Mission</h2>
+      <ul>
+        <li>Provide hands-on learning with cutting-edge technologies.</li>
+        <li>Encourage curiosity, problem-solving, and entrepreneurship.</li>
+        
+      </ul>
+    </div>
+    
+    <div class="section">
+      <h2>💻 Trending Courses</h2>
+      <div class="courses">
+        <div class="course-card">
+          <h3>🌐 Web Development</h3>
+          <p>HTML, CSS, JavaScript, React</p>
+        </div>
+        <div class="course-card">
+          <h3>🤖 Artificial Intelligence</h3>
+          <p>Machine Learning & Data Science</p>
+        </div>
+        <div class="course-card">
+          <h3>📱 full stack Development</h3>
+          <p>Flutter, React Native, Kotlin</p>
+        </div>
+        <div class="course-card">
+          <h3>☁ Ui & Ux design</h3>
+          <p>AWS, Azure, DevOps Basics</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">© 2025 Tech Department • Designed with ⚡ Creativity & Code</div>
+  </div>
+</body>
+</html> 
+
